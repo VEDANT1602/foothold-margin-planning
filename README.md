@@ -1,8 +1,16 @@
-# How much of a candidate foothold does a second terrain map observe?
+# How much of a foothold can a second terrain map check?
 
-Terrain mapping study by Vedant Thaker, Independent Researcher, Jeffersonville, Indiana, USA. Revised November 24, 2026.
+On one ANYmal C traverse, a survey contradicted 13 of 190 tiles that looked level in the robot scans. It supported 104. The other 73 had too little survey coverage for a decision.
 
-A course survey can check whether a patch looks level only where it has measured the floor. Thirty lidar scans from one ANYmal C traverse yielded 10,200 candidate scan–tile observations. After per-scan registration to the survey, 190 tiles had at least five occupied robot cells and an observed height range of at most 0.10 m. With the same five-cell coverage requirement, the survey supported 104 selections, contradicted 13 and left 73 unresolved. Requiring complete survey coverage made only 13 of those 190 selections assessable. Placing the same scans with onboard motion and a single opening survey anchor gave 194 selections, with 77 supported, 49 contradicted and 68 unresolved. Both how much the survey observes and how the scans are placed affect the apparent agreement on this traverse.
+![Survey-registered tiles had 104 supported, 13 contradicted and 73 unresolved selections. Onboard placement gave 77, 49 and 68.](study/traverse-coverage.png)
+
+The counts come from 30 scans and 340 candidate tiles per scan. A selection needed at least five occupied robot cells and a measured height range no greater than 0.10 m. With five survey cells required, 117 of the 190 selections were assessable. Asking for all nine survey cells left 13 assessable. These are scan–tile observations along a single traverse. [Per-scan counts](study/quadruped_footprints.csv)
+
+How the scans were aligned also mattered. Using onboard motion and a single initial survey anchor gave 194 selections, of which the survey supported 77 and contradicted 49. It left 68 unresolved. [Onboard-placement counts](study/online_footprints.csv) · [Plot script](study/plot_traverse.py)
+
+Run `python study/verify.py` to recompute the denominators from the released counts. Going back to the lidar scans requires the [ETH source files and registration instructions](study/README.md). The planning simulator in the repository root answers an earlier question.
+
+Terrain mapping study by Vedant Thaker, Independent Researcher, Jeffersonville, Indiana, USA. Revised November 24, 2026. [Preparation record](study/PREPARATION.md)
 
 [Paper (PDF)](manuscript.pdf) · [Editable text](manuscript.md) · [Methods and study files](study/README.md) · [Manuscript history](study/VERSION.md)
 
