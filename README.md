@@ -10,7 +10,7 @@ How the scans were aligned also mattered. Using onboard motion and a single init
 
 Run `python study/verify.py` to recompute the denominators from the released counts. Going back to the lidar scans requires the [ETH source files and registration instructions](study/README.md). The planning simulator in the repository root answers an earlier question.
 
-Terrain mapping study by Vedant Thaker, Independent Researcher, Jeffersonville, Indiana, USA. Revised November 24, 2026. [Preparation record](study/PREPARATION.md)
+Terrain mapping study by Vedant Thaker. [Edition history](study/PREPARATION.md) · [Technical-report catalog](https://github.com/VEDANT1602/research-library/blob/main/CATALOG.md)
 
 [Paper (PDF)](manuscript.pdf) · [Editable text](manuscript.md) · [Methods and study files](study/README.md) · [Manuscript history](study/VERSION.md)
 
